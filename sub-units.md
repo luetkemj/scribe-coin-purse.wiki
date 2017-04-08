@@ -3,8 +3,9 @@
 ## Description
 Takes a copper value and returns and object containing each denomination and their value.
 
-*ex:* 1161 would return 
+
 ```javascript
+// ex: 1161 would return 
 {
   CP: 1,
   SP: 1,
