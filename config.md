@@ -2,11 +2,9 @@
 
 Most functions accept a config object.
 
-Supported config values:
+## Supported config values:
 
-denominations
-
-## denominations
+### denominations
 
 An array of denomination objects
 
