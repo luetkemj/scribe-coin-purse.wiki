@@ -6,6 +6,8 @@ A Fantasy RPG Currency Exchange.
 
 - [copperValue(exp, config)](https://github.com/luetkemj/scribe-coin-purse/wiki/copper-value)
 - [parser(exp)](https://github.com/luetkemj/scribe-coin-purse/wiki/parser)
+- [subUnits(copper, config)](https://github.com/luetkemj/scribe-coin-purse/wiki/sub-units)
+- [values(exp)](https://github.com/luetkemj/scribe-coin-purse/wiki/values)
 
 # Config
 
