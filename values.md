@@ -18,8 +18,9 @@ total(array, config)
 
 ## Example: 
 ```javascript
-values(1161) =>
-{
+const vals = values(1161);
+
+vals === {
   CP: 1161,
   SP: 116,
   EP: 23,
