@@ -5,7 +5,7 @@ Returns the total copper value of *string*.
 
 ## Usage
 
-copperValue(exp, config)
+copperValue(string, config)
 
  * **string** {string} _required_
    * A string with value denomination pairs in it to be parsed
@@ -14,7 +14,7 @@ copperValue(exp, config)
    * an object containing configuration options
    * default value: { [denominations](https://github.com/luetkemj/scribe-coin-purse/wiki/config#denominations) }
 
- * @return {number} [total copper value of exp]
+ * @return {number} [total copper value all value denomination pairs in string]
 
 ## Example
 ```javascript
