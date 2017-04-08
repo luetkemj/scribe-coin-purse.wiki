@@ -13,7 +13,7 @@ Schema:
 ```javacript
 {
   name: String,
-  abrv: String, (must be two letters)
+  abrv: String, (must be two uppercase letters)
   copperValue: Number,
 }
 ```
