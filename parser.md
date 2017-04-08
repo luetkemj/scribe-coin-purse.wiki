@@ -17,11 +17,18 @@ parser(exp, config)
  * @return {array}
 ```javascript
 [
-  { 
+  {
     match: String, // the match found
     value: String, // the value in the found match
     denomination: String, // the denomination in the found match
   },
   ...
 ]
+```
+
+## Example
+```javascript
+const val = parser('This sword is worth 20gp');
+
+val === { match: '20gp', value: '20', denomination: 'GP' };
 ```
