@@ -8,4 +8,4 @@ A Fantasy RPG Currency Exchange.
 
 # Config
 
--[config](https://github.com/luetkemj/scribe-coin-purse/wiki/config)
+- [config](https://github.com/luetkemj/scribe-coin-purse/wiki/config)
