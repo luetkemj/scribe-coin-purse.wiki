@@ -28,10 +28,10 @@ subUnits(coppers, config)
  * @return {object} [contains a key for each denomination in denominations]
 ```javascript
 {
-  CP: 0, // Number
-  SP: 0, // Number
-  EP: 0, // Number
-  GP: 0, // Number
-  PP: 0, // Number
+  CP: 0,
+  SP: 0,
+  EP: 0,
+  GP: 0,
+  PP: 0,
 }
 ```
