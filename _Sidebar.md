@@ -1,7 +1,5 @@
-* [home](https://github.com/luetkemj/scribe-coin-purse/wiki)
-
+[home](https://github.com/luetkemj/scribe-coin-purse/wiki)
 #### API
-* [copperValue()](https://github.com/luetkemj/scribe-coin-purse/wiki/copper-value)
-
+[copperValue()](https://github.com/luetkemj/scribe-coin-purse/wiki/copper-value)
 #### Config
-* [config](https://github.com/luetkemj/scribe-coin-purse/wiki/config)
+[config](https://github.com/luetkemj/scribe-coin-purse/wiki/config)
