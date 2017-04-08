@@ -5,7 +5,7 @@ Takes a copper value and returns and object containing each denomination and the
 
 
 ```javascript
-// ex: 1161 would return 
+// ex: subUnits(1161) would return 
 {
   CP: 1,
   SP: 1,
