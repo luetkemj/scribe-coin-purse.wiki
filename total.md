@@ -5,13 +5,13 @@ Returns the total copper value of all expressions in *array*
 
 ## Usage
 
-copperValue(exp, config)
+total(array, config)
 
- * **exp** {string} _required_
-   * A string with value denomination pairs in it to be parsed
+ * **array** {array} _required_
+   * An array of strings containing value denomination pairs
  
 * **config** {object} _optional_
    * an object containing configuration options
    * default value: { [denominations](https://github.com/luetkemj/scribe-coin-purse/wiki/config#denominations) }
 
- * @return {number} [total copper value of exp]
+ * @return {number}
