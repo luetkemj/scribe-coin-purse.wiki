@@ -3,7 +3,7 @@
 ## Description
 Takes a copper value and returns and object containing each denomination and their value.
 
-*ex* 1161 would return 
+*ex:* 1161 would return 
 ```javascript
 {
   CP: 1,
