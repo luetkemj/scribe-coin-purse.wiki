@@ -15,3 +15,10 @@ copperValue(exp, config)
    * default value: { [denominations](https://github.com/luetkemj/scribe-coin-purse/wiki/config#denominations) }
 
  * @return {number} [total copper value of exp]
+
+## Example
+```javascript
+const val = copperValue('This sword is worth 20gp');
+
+val === 200;
+```
