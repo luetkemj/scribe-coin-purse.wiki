@@ -20,5 +20,5 @@ copperValue(string, config)
 ```javascript
 const val = copperValue('This sword is worth 20gp');
 
-val === 200;
+val === 2000;
 ```
